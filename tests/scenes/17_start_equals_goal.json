@@ -1,0 +1,44 @@
+{
+  "id": "eval_start_eq_goal",
+  "bounds": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      10,
+      10,
+      10
+    ]
+  },
+  "start": [
+    5,
+    5,
+    2
+  ],
+  "goal": [
+    5,
+    5,
+    2
+  ],
+  "max_altitude": 9,
+  "max_distance": 20,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "side_box",
+      "min": [
+        7,
+        4,
+        0
+      ],
+      "max": [
+        9,
+        6,
+        5
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

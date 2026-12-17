@@ -1,0 +1,44 @@
+{
+  "id": "eval_negative",
+  "bounds": {
+    "min": [
+      -30.0,
+      -25.0,
+      -20.0
+    ],
+    "max": [
+      -10.0,
+      -5.0,
+      -2.0
+    ]
+  },
+  "start": [
+    -28.0,
+    -15.0,
+    -12.0
+  ],
+  "goal": [
+    -12.0,
+    -15.0,
+    -12.0
+  ],
+  "max_altitude": -4.0,
+  "max_distance": 45.0,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "neg_pillar",
+      "min": [
+        -22.0,
+        -19.0,
+        -20.0
+      ],
+      "max": [
+        -18.0,
+        -11.0,
+        -8.0
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

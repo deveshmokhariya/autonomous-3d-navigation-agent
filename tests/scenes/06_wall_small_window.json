@@ -1,0 +1,83 @@
+{
+  "id": "eval_wall_window",
+  "bounds": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      10,
+      10,
+      10
+    ]
+  },
+  "start": [
+    1,
+    5,
+    2
+  ],
+  "goal": [
+    9,
+    5,
+    2
+  ],
+  "max_altitude": 9,
+  "max_distance": 35,
+  "clearance": 0.3,
+  "obstacles": [
+    {
+      "id": "w_bottom",
+      "min": [
+        4,
+        0,
+        0
+      ],
+      "max": [
+        6,
+        10,
+        4.0
+      ]
+    },
+    {
+      "id": "w_top",
+      "min": [
+        4,
+        0,
+        5.4
+      ],
+      "max": [
+        6,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "w_left",
+      "min": [
+        4,
+        0,
+        4.0
+      ],
+      "max": [
+        6,
+        4.0,
+        5.4
+      ]
+    },
+    {
+      "id": "w_right",
+      "min": [
+        4,
+        5.4,
+        4.0
+      ],
+      "max": [
+        6,
+        10,
+        5.4
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

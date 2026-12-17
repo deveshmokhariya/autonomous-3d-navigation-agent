@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "C",
+  "request": "Find three routes and recommend the shortest.",
+  "status": "infeasible",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "wall"
+    ]
+  },
+  "routes": [],
+  "recommended_route_id": null,
+  "attempts": 4,
+  "max_attempts": 12,
+  "explanation": "Deterministic feasibility analysis successfully proved that the scene is infeasible. Obstacle 'wall' inflated by the requested clearance (0.5 m) spans the entire cross-section at x=4.000 m, completely separating the start [1.0, 5.0, 2.0] and goal [9.0, 5.0, 2.0]. Therefore, no valid routes can exist.",
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacle 'wall' inflated by clearance 0.5 m spans the entire allowed cross-section at x=4.000 m between start and goal."
+  }
+}

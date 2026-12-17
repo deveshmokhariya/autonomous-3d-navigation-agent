@@ -1,0 +1,44 @@
+{
+  "id": "eval_large_bounds",
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1000.0,
+      1000.0,
+      200.0
+    ]
+  },
+  "start": [
+    50.0,
+    500.0,
+    50.0
+  ],
+  "goal": [
+    950.0,
+    500.0,
+    50.0
+  ],
+  "max_altitude": 180.0,
+  "max_distance": 2500.0,
+  "clearance": 10.0,
+  "obstacles": [
+    {
+      "id": "mega_tower",
+      "min": [
+        400.0,
+        350.0,
+        0.0
+      ],
+      "max": [
+        600.0,
+        650.0,
+        120.0
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "eval_narrow_gap",
+  "bounds": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      10,
+      10,
+      10
+    ]
+  },
+  "start": [
+    1,
+    5,
+    2
+  ],
+  "goal": [
+    9,
+    5,
+    2
+  ],
+  "max_altitude": 8,
+  "max_distance": 30,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "low_block",
+      "min": [
+        4,
+        0,
+        0
+      ],
+      "max": [
+        6,
+        4.45,
+        9
+      ]
+    },
+    {
+      "id": "high_block",
+      "min": [
+        4,
+        5.55,
+        0
+      ],
+      "max": [
+        6,
+        10,
+        9
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

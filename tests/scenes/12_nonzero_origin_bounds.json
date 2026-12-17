@@ -1,0 +1,44 @@
+{
+  "id": "eval_nonzero_bounds",
+  "bounds": {
+    "min": [
+      100.0,
+      200.0,
+      50.0
+    ],
+    "max": [
+      120.0,
+      220.0,
+      65.0
+    ]
+  },
+  "start": [
+    102.0,
+    210.0,
+    54.0
+  ],
+  "goal": [
+    118.0,
+    210.0,
+    54.0
+  ],
+  "max_altitude": 62.0,
+  "max_distance": 50.0,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "shifted_box",
+      "min": [
+        108.0,
+        206.0,
+        50.0
+      ],
+      "max": [
+        112.0,
+        214.0,
+        58.0
+      ]
+    }
+  ],
+  "preference": "shortest"
+}

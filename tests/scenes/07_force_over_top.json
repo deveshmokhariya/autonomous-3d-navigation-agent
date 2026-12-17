@@ -1,0 +1,44 @@
+{
+  "id": "eval_over_top",
+  "bounds": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      10,
+      10,
+      10
+    ]
+  },
+  "start": [
+    1,
+    5,
+    2
+  ],
+  "goal": [
+    9,
+    5,
+    2
+  ],
+  "max_altitude": 9,
+  "max_distance": 35,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "low_curb",
+      "min": [
+        4,
+        0,
+        0
+      ],
+      "max": [
+        6,
+        10,
+        5
+      ]
+    }
+  ],
+  "preference": "shortest"
+}
